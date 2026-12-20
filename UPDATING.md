@@ -146,8 +146,8 @@ git add data/ && git commit -m "Refresh listings: +N new, M no longer live (YYYY
 git push origin main  # triggers .github/workflows/pages.yml -> GitHub Pages
 ```
 
-The site is https://nobodyme.github.io/rentable-properties/. About a minute after the push, check that
-`https://nobodyme.github.io/rentable-properties/data/properties.json` shows today's date in `updated`. If it
+The site is https://thatnaveenguy.github.io/rentable-properties/. About a minute after the push, check that
+`https://thatnaveenguy.github.io/rentable-properties/data/properties.json` shows today's date in `updated`. If it
 doesn't, check the "Deploy to GitHub Pages" workflow run on `main`.
 
 The build removes the origin's name from the published data copy, and the site itself refers only to the

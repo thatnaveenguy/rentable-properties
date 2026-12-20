@@ -1,7 +1,7 @@
 # rentable-properties
 
 A static rental finder deployed to GitHub Pages from `main`:
-https://nobodyme.github.io/rentable-properties/. Design lives in `site/`, content in `data/`.
+https://thatnaveenguy.github.io/rentable-properties/. Design lives in `site/`, content in `data/`.
 The site is built by `scripts/build.sh` and deployed by `.github/workflows/pages.yml`.
 Data refreshes follow `UPDATING.md`.
 
