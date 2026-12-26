@@ -28,6 +28,10 @@
     {
       "id": "nobroker-068534325c",
       "reason": "Pinned in Triplicane, but its own address is 10 Spur Tank Road, Chetpet, so the 24-min drive time is understated (2026-12-22)."
+    },
+    {
+      "id": "nobroker-6f24255f80",
+      "reason": "Pin is a rounded 13.07, 80.24, but its own address is 4th Street, Puzhuthivakkam, well outside the drive zone (2026-12-26)."
     }
   ]
 }
